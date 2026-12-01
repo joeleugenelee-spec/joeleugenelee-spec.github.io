@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+/* Old cold-caller links (invites, sign-in and calendar returns) used the site root; the app now lives at /leads/. */
+(function(){var q=location.search,h=location.hash;
+if(/[?&](team|gcal|code|error|error_description)=/.test(q)||/access_token|error=|type=recovery/.test(h)){location.replace('/leads/'+q+h);}})();
+</script>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Moonshot Sites: websites for local businesses that don't have one</title>
+<meta name="description" content="Moonshot Sites builds a free demo of your business's website and shows it to you on a 15-minute Google Meet. You decide after you have seen it.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#050608">
+<link rel="icon" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Courier+Prime:wght@400;700&family=Outfit:wght@300;400;500;600&family=Jost:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css?v=21">
+<link rel="stylesheet" href="assets/app.css?v=21">
+</head>
+<body>
+<a class="skip" href="#pick" data-go="pick">Skip to choosing your business</a>
+
+<header class="nav nav--over">
+  <div class="wrap">
+    <a class="brand" href="index.html"><i aria-hidden="true"></i>Moonshot Sites</a>
+    <ul class="nav__links" id="menu">
+      <li><a href="index.html" aria-current="page">Home</a></li>
+      <li><a href="#pick" data-go="pick">Onboarding</a></li>
+      <li><a href="about.html">About us</a></li>
+    </ul>
+    <a class="btn btn--go" href="#pick" data-go="pick">See your site</a>
+    <button class="nav__toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+  </div>
+</header>
+
+<main>
+  <!-- 1. INTRO: the only thing on screen until the visitor starts the flight -->
+  <section class="space stage stage--flex intro is-on" data-stage="intro">
+    <canvas aria-hidden="true"></canvas>
+    <div class="wrap">
+      <h1>Websites for local businesses that don't have one</h1>
+      <p class="lead">We build a demo of your site first and show it to you on a 15-minute Google Meet. Looking is free, and you decide after you've seen it.</p>
+      <div class="btn-row">
+        <button class="btn btn--go" data-go="flight">Start the flight</button>
+        <button class="btn" data-go="pick">See your kind of site</button>
+      </div>
+    </div>
+    <div class="intro__hint" aria-hidden="true"><div class="wrap">Touch or move through the moon</div></div>
+  </section>
+
+  <!-- 2. THE FLIGHT: one unbroken shot in which each kind of business morphs into the next -->
+  <section class="space stage flight" data-stage="flight" data-frames="240">
+    <div class="flight__pin">
+      <img class="flight__still" src="assets/morph/d/f_001.jpg" alt="">
+      <canvas role="img" aria-label="Film: a galaxy reshapes into a barber pole, then a classic car, a house at dusk, a burger, a salon chair and jars on a shop wall, in one continuous shot"></canvas>
+      <div class="mb" data-at="0" data-tone="dark"><div class="wrap"><p class="mb__big">Every local business gets found the same way now.</p><p class="mb__p">Six of them are ahead. Scroll and watch one turn into the next.</p></div></div>
+      <div class="mb" data-at="1" data-tone="dark"><div class="wrap"><p class="mb__k">Barber shops</p><p class="mb__big">New in town, he searches for a barber.</p><p class="mb__p">Your regulars know where you are. He picks from what his phone shows him.</p></div></div>
+      <div class="mb" data-at="2" data-tone="dark"><div class="wrap"><p class="mb__k">Auto repair</p><p class="mb__big">The car quits, and the driver picks a shop from a phone.</p><p class="mb__p">The listing that shows its services, its hours and a number looks like the safer call.</p></div></div>
+      <div class="mb" data-at="3" data-tone="dark"><div class="wrap"><p class="mb__k">Home services</p><p class="mb__big">A leak at midnight. They call the first company that looks real.</p><p class="mb__p">A site shows what you fix, where you work and how to reach you.</p></div></div>
+      <div class="mb" data-at="4" data-tone="dark"><div class="wrap"><p class="mb__k">Restaurants</p><p class="mb__big">They check the menu before they drive over.</p><p class="mb__p">No menu and no hours, and some of them choose the place that shows both.</p></div></div>
+      <div class="mb" data-at="5" data-tone="light"><div class="wrap"><p class="mb__k">Salons</p><p class="mb__big">New clients choose with their eyes.</p><p class="mb__p">They want to see your work, your services and your prices before they book.</p></div></div>
+      <div class="mb" data-at="6" data-tone="light"><div class="wrap"><p class="mb__k">Shops and stores</p><p class="mb__big">They look at what's on the shelves before making the trip.</p><p class="mb__p">So we build your site before you pay anything, and show it to you on a 15-minute Google Meet.</p><div class="btn-row"><button class="btn btn--go" data-go="numbers">See the numbers</button></div></div></div>
+      <div class="flight__meter" aria-hidden="true"><div class="wrap"><span>Scroll</span><div class="flight__track"><b></b></div></div></div>
+    </div>
+  </section>
+
+  <!-- 3. THE NUMBERS: the astro graph -->
+  <section class="space stage screen numbers" data-stage="numbers">
+    <div class="stars stars--far" aria-hidden="true"></div><div class="stars" aria-hidden="true"></div>
+    <div class="wrap">
+      <h2>What the surveys say about local search</h2>
+      <p class="sub">Each rocket flies as far as its percentage. The planets show how many small businesses already have a website.</p>
+      <div class="graph">
+        <ol class="tracks">
+          <li class="track" data-v="98"><div class="track__top"><span class="track__n">98%</span><p class="track__t">of consumers went online to find information about a local business.<small>BrightLocal survey, 2022</small></p></div><div class="track__lane"><i class="track__trail"></i><div class="track__ship blend"><video muted playsinline loop autoplay preload="none" poster="assets/space/rocket.jpg" src="assets/space/rocket.mp4"></video></div></div></li>
+          <li class="track" data-v="84"><div class="track__top"><span class="track__n">84%</span><p class="track__t">of US consumers said a business with a website is more credible than one with only a social media page.<small>Verisign survey, 2015</small></p></div><div class="track__lane"><i class="track__trail"></i><div class="track__ship blend"><video muted playsinline loop autoplay preload="none" poster="assets/space/rocket.jpg" src="assets/space/rocket.mp4"></video></div></div></li>
+          <li class="track" data-v="76"><div class="track__top"><span class="track__n">76%</span><p class="track__t">of people who searched on their phone for something nearby visited a business within a day.<small>Google, 2016</small></p></div><div class="track__lane"><i class="track__trail"></i><div class="track__ship blend"><video muted playsinline loop autoplay preload="none" poster="assets/space/rocket.jpg" src="assets/space/rocket.mp4"></video></div></div></li>
+          <li class="track" data-v="28"><div class="track__top"><span class="track__n">28%</span><p class="track__t">of those nearby searches ended in a purchase.<small>Google, 2016</small></p></div><div class="track__lane"><i class="track__trail"></i><div class="track__ship blend"><video muted playsinline loop autoplay preload="none" poster="assets/space/rocket.jpg" src="assets/space/rocket.mp4"></video></div></div></li>
+        </ol>
+        <div class="split" role="img" aria-label="83 percent of US small businesses have a website and 17 percent do not, according to a 2025 Clutch survey">
+          <div class="split__orbit"></div>
+          <figure class="has"><img src="assets/obj/ringed.webp" alt=""><figcaption>83%<small>have a website</small></figcaption></figure>
+          <figure class="hasnt"><img src="assets/obj/moon.webp" alt=""><figcaption>17%<small>don't</small></figcaption></figure>
+        </div>
+      </div>
+      <div class="numbers__foot">
+        <p class="sources">Sources: <a href="https://www.brightlocal.com/research/local-consumer-review-survey/" rel="noopener">BrightLocal Local Consumer Review Survey</a>, <a href="https://blog.verisign.com/getting-online/verisign-2015-online-survey-97-percent-of-smbs-would-recommend-having-a-website-to-other-smbs/" rel="noopener">Verisign 2015 online survey</a>, <a href="https://thinkwithgoogle.com/data/local-search-conversion-statistics" rel="noopener">Think with Google</a>, <a href="https://clutch.co/resources/state-of-small-business-websites-2025" rel="noopener">Clutch 2025 small business survey</a>. These are survey results about consumers in general. They don't predict what a website would do for your business.</p>
+        <button class="btn btn--go" data-go="pick">Pick your business</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. PICK -->
+  <section class="space stage stage--flex screen pick" data-stage="pick">
+    <div class="stars stars--far" aria-hidden="true"></div><div class="stars" aria-hidden="true"></div>
+    <div class="wrap">
+      <h2>What kind of business do you run?</h2>
+      <p class="sub">Pick one and build its site on the screen, one answer at a time.</p>
+      <div class="tiles">
+        <button type="button" class="tile" data-trade="food"><img src="assets/obj/food.webp" alt="" width="124" height="124">Restaurant</button>
+        <button type="button" class="tile" data-trade="barber" disabled><img src="assets/obj/barber.webp" alt="" width="124" height="124">Barber shop<small>Coming next</small></button>
+        <button type="button" class="tile" data-trade="auto" disabled><img src="assets/obj/auto.webp" alt="" width="124" height="124">Auto repair, tires or towing<small>Coming next</small></button>
+        <button type="button" class="tile" data-trade="salon" disabled><img src="assets/obj/salon.webp" alt="" width="124" height="124">Salon, beauty or nails<small>Coming next</small></button>
+        <button type="button" class="tile" data-trade="home" disabled><img src="assets/obj/home.webp" alt="" width="124" height="124">Home services<small>Coming next</small></button>
+        <button type="button" class="tile" data-trade="shop" disabled><img src="assets/obj/shop.webp" alt="" width="124" height="124">Shop or store<small>Coming next</small></button>
+        <button type="button" class="tile" data-trade="other" disabled><img src="assets/obj/other.webp" alt="" width="124" height="124">Something else<small>Coming next</small></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. THE BRIDGE: the owner's restaurant gets built on the astronaut's monitor, one answer at a time -->
+  <section class="space stage bridge" data-stage="bridge">
+    <div class="scene" aria-hidden="true"><video muted playsinline loop preload="none" poster="assets/space/desk.jpg" src="assets/space/desk.mp4"></video></div>
+    <div class="scene__fade" aria-hidden="true"></div>
+    <div class="monitor">
+      <form class="live" id="live" novalidate>
+        <video class="live__v" muted playsinline preload="auto" aria-hidden="true" poster="assets/live/food/s0.jpg"></video>
+        <video class="live__v" muted playsinline preload="auto" aria-hidden="true"></video>
+        <div class="live__grade"></div>
+
+        <div class="sc is-on" data-sc="0">
+          <div class="sc-name">
+            <input class="n1 neon" data-k="business" data-fit="6.6" required type="text" maxlength="40" autocomplete="off" data-1p-ignore data-lpignore="true" placeholder="Your restaurant" aria-label="Restaurant name">
+            <input class="n2 neon" data-k="phone" required type="tel" maxlength="24" autocomplete="off" data-1p-ignore data-lpignore="true" placeholder="Type your phone number" aria-label="Phone number">
+          </div>
+        </div>
+        <div class="sc" data-sc="1">
+          <div class="sc-stack">
+            <div class="call"><b>01</b><input data-k="dish1" required type="text" maxlength="28" autocomplete="off" data-1p-ignore data-lpignore="true" placeholder="Your best seller" aria-label="Best-selling dish"></div>
+            <div class="call"><b>02</b><input data-k="dish2" type="text" maxlength="28" autocomplete="off" data-1p-ignore data-lpignore="true" placeholder="A second dish" aria-label="Second dish, optional"></div>
+            <div class="call"><b>03</b><input data-k="dish3" type="text" maxlength="28" autocomplete="off" data-1p-ignore data-lpignore="true" placeholder="A third dish" aria-label="Third dish, optional"></div>
+          </div>
+        </div>
+        <div class="sc" data-sc="2">
+          <div class="sc-table"><div>
+            <input class="f1 foil" data-k="street" data-fit="6.2" required type="text" maxlength="40" autocomplete="off" data-1p-ignore data-lpignore="true" placeholder="Type your street address" aria-label="Street address">
+            <input class="f2 foil" data-k="town" required type="text" maxlength="40" autocomplete="off" data-1p-ignore data-lpignore="true" placeholder="Type your town and state" aria-label="Town and state">
+          </div></div>
+        </div>
+        <div class="sc" data-sc="3">
+          <div class="sc-reach" role="group" aria-label="How new customers should reach you">
+            <button type="button" class="tag" role="checkbox" aria-checked="false" data-v="Call us">Call us<i></i></button>
+            <button type="button" class="tag" role="checkbox" aria-checked="false" data-v="Order online">Order online<i></i></button>
+            <button type="button" class="tag" role="checkbox" aria-checked="false" data-v="Reserve a table">Reserve a table<i></i></button>
+            <button type="button" class="tag" role="checkbox" aria-checked="false" data-v="Walk in">Walk in<i></i></button>
+          </div>
+        </div>
+        <div class="sc" data-sc="4">
+          <div class="sc-hours"><input class="neon" data-k="hours" data-fit="4.4" required type="text" maxlength="34" autocomplete="off" data-1p-ignore data-lpignore="true" placeholder="Type your hours" aria-label="Opening hours"></div>
+        </div>
+        <div class="sc" data-sc="5">
+          <div class="sc-ticket">
+            <div class="t-h">Meet invite</div>
+            <div><label for="t-owner">Your name</label><input id="t-owner" data-k="owner" required type="text" maxlength="40" autocomplete="off" data-1p-ignore data-lpignore="true" placeholder="Type your name"></div>
+            <div><label for="t-email">Email</label><input id="t-email" data-k="email" required type="email" maxlength="80" autocomplete="off" data-1p-ignore data-lpignore="true" placeholder="Type your email"></div>
+            <div role="radiogroup" aria-label="Better time for the Meet" style="display:grid;gap:1.2cqw"><button type="button" class="t-opt" role="radio" aria-checked="false" data-t="Mornings">Mornings</button><button type="button" class="t-opt" role="radio" aria-checked="false" data-t="Afternoons">Afternoons</button></div>
+          </div>
+        </div>
+
+        <div class="slate">
+          <span class="slate__n" id="sl-n">1 / 6</span>
+          <p class="slate__q" id="sl-q" aria-live="polite"></p>
+          <span style="flex:1"></span><button type="button" id="sl-back" hidden>Back</button>
+          <button type="submit" class="go" id="sl-go" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></button>
+        </div>
+      </form>
+      <div class="rs is-off" id="rs" tabindex="0" aria-label="Preview of your restaurant's website">
+        <div class="rs__track"><div class="rs__stage">
+          <img class="rs__poster" src="assets/site/food/a_01.jpg" alt="">
+          <canvas role="img" aria-label="A cheeseburger lifts off its tray, separates into layers, is joined by fries and a shake, and a takeaway box opens"></canvas>
+          <div class="rs__shade"></div>
+          <header class="rs__nav"><b data-b="name"></b><span data-b="nav1"></span><span data-b="nav2"></span><button class="rs-btn" data-b="cta" data-jump="3"></button></header>
+          <div class="rs__ch" data-ch="0"><h3 data-b="name"></h3><p><span data-b="tagline"></span> <span data-b="hoursline"></span></p><div class="rs__row"><button class="rs-btn" data-b="cta" data-jump="3"></button><button class="rs-btn rs-btn--line" data-jump="1" data-b="see"></button></div></div>
+          <div class="rs__ch" data-ch="1"><p class="k">Known for</p><ol class="rs__known"><li data-b="dish1"></li><li data-b="dish2"></li><li data-b="dish3"></li></ol></div>
+          <div class="rs__ch" data-ch="2"><p class="k">Find us</p><h3 class="md" data-b="street"></h3><p data-b="town"></p><div class="rs__row"><button class="rs-btn" data-jump="5">Get directions</button></div></div>
+          <div class="rs__ch" data-ch="3"><p class="k" data-b="reachk"></p><h3 class="md" data-b="cta"></h3><p data-b="phoneline"></p><div class="rs__row" data-b="reachrow"></div></div>
+          <div class="rs__scroll">Scroll</div>
+        </div></div>
+        <section class="rs__menu"><h4 data-b="list"></h4><p data-b="hoursline2"></p><div class="rs__grid">
+          <figure><img src="assets/site/food/l1.jpg" alt=""><figcaption data-b="dish1"></figcaption></figure>
+          <figure><img src="assets/site/food/l2.jpg" alt=""><figcaption data-b="dish2"></figcaption></figure>
+          <figure><img src="assets/site/food/l3.jpg" alt=""><figcaption data-b="dish3"></figcaption></figure>
+          <figure><img src="assets/site/food/l4.jpg" alt=""><figcaption data-b="extra"></figcaption></figure>
+        </div></section>
+        <footer class="rs__foot"><div><h4 data-b="name"></h4><button class="rs-btn" data-b="cta" data-jump="0"></button></div><dl><div><dt>Address</dt><dd data-b="address"></dd></div><div><dt>Phone</dt><dd data-b="phone"></dd></div><div><dt>Open</dt><dd data-b="hours"></dd></div></dl><small data-b="note"></small></footer>
+      </div>
+      <p class="demo-note">THIS IS A DEMO NOT WHAT YOUR SITE WILL LOOK LIKE!</p>
+      <div class="rs__done"><button type="button" id="rs-submit" class="is-go">Submit application</button><button type="button" id="rs-copy">Copy my answers</button><button type="button" id="rs-edit">Edit answers</button></div>
+    </div>
+  </section>
+</main>
+
+<div class="sent" id="sent" hidden>
+  <video class="sent__fly" muted playsinline preload="none" src="assets/send/fly.mp4" aria-hidden="true"></video>
+  <div class="sent__room">
+    <video muted playsinline preload="none" src="assets/send/control.mp4" poster="assets/send/control.jpg" aria-hidden="true"></video>
+    <div class="sent__screen" role="status">
+      <p class="sent__k">Moonshot Sites mission control</p>
+      <h2 tabindex="-1" id="sent-h">Application received</h2>
+      <p id="sent-who"></p>
+      <p class="sent__n" id="sent-note"></p>
+      <button type="button" id="sent-back">Back to my site</button>
+    </div>
+  </div>
+</div>
+
+<div class="wipe" aria-hidden="true"></div>
+
+<script src="assets/site.js?v=21"></script>
+<script src="assets/app.js?v=21"></script>
+</body>
+</html>

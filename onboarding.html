@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Onboarding questions: Moonshot Sites</title>
+<meta name="description" content="Seven short questions about your business, so the demo website we build is about you. About two minutes.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#e7e5df">
+<link rel="icon" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#form">Skip to the questions</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html"><i aria-hidden="true"></i>Moonshot Sites</a>
+    <ul class="nav__links" id="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="onboarding.html" aria-current="page">Onboarding questions</a></li>
+      <li><a href="about.html">About us</a></li>
+    </ul>
+    <button class="nav__toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+  </div>
+</header>
+
+<main class="ob">
+  <aside class="ob__side" aria-hidden="true">
+    <img src="assets/img/moon.jpg" alt="">
+    <div class="ob__moon"></div>
+    <div class="cap"><b id="cap-h">Seven questions</b><span id="cap-p">Each answer brings a little more of your site into view.</span></div>
+  </aside>
+
+  <form class="ob__main" id="form" novalidate>
+    <div class="ob__count" id="count" aria-live="polite">Question 1 of 7</div>
+    <div class="ob__bar"><b></b></div>
+
+    <section class="step is-on" data-key="business">
+      <h1>What is your business called?</h1>
+      <p class="hint">The name as it's written on your sign.</p>
+      <div class="field"><label for="q-business">Business name</label><input type="text" id="q-business" autocomplete="organization" maxlength="80"><p class="err">Write your business name.</p></div>
+    </section>
+
+    <section class="step" data-key="trade" data-pick="one">
+      <h2>What kind of business is it?</h2>
+      <p class="hint">Pick the closest one.</p>
+      <div class="opts" role="radiogroup" aria-label="Kind of business">
+        <button type="button" class="opt" role="radio" aria-checked="false">Auto repair, tires or towing</button>
+        <button type="button" class="opt" role="radio" aria-checked="false">Salon, beauty or nails</button>
+        <button type="button" class="opt" role="radio" aria-checked="false">Barber shop</button>
+        <button type="button" class="opt" role="radio" aria-checked="false">Restaurant</button>
+        <button type="button" class="opt" role="radio" aria-checked="false">Home services</button>
+        <button type="button" class="opt" role="radio" aria-checked="false">Shop or store</button>
+        <button type="button" class="opt" role="radio" aria-checked="false">Something else</button>
+      </div>
+      <p class="msg" role="alert"></p>
+    </section>
+
+    <section class="step" data-key="town">
+      <h2>What town are you in?</h2>
+      <p class="hint">Town and state. This goes in your page's headline, so people nearby find you.</p>
+      <div class="field"><label for="q-town">Town and state</label><input type="text" id="q-town" autocomplete="address-level2" maxlength="80"><p class="err">Write your town and state.</p></div>
+    </section>
+
+    <section class="step" data-key="found" data-pick="many">
+      <h2>Where do customers find you now?</h2>
+      <p class="hint">Pick every one that applies. The site will link to the pages you already have.</p>
+      <div class="opts" role="group" aria-label="Where customers find you now">
+        <button type="button" class="opt" data-multi role="checkbox" aria-checked="false">Word of mouth</button>
+        <button type="button" class="opt" data-multi role="checkbox" aria-checked="false">Walk-ins and passing traffic</button>
+        <button type="button" class="opt" data-multi role="checkbox" aria-checked="false">Google Maps</button>
+        <button type="button" class="opt" data-multi role="checkbox" aria-checked="false">Facebook</button>
+        <button type="button" class="opt" data-multi role="checkbox" aria-checked="false">Instagram</button>
+        <button type="button" class="opt" data-multi role="checkbox" aria-checked="false">A booking or ordering page</button>
+      </div>
+      <p class="msg" role="alert"></p>
+    </section>
+
+    <section class="step" data-key="job" data-pick="one">
+      <h2>What should the site do first?</h2>
+      <p class="hint">Whatever you pick goes at the top of the page.</p>
+      <div class="opts" role="radiogroup" aria-label="What the site should do first">
+        <button type="button" class="opt" role="radio" aria-checked="false">Get people to call us</button>
+        <button type="button" class="opt" role="radio" aria-checked="false">Show our services and prices, or our menu</button>
+        <button type="button" class="opt" role="radio" aria-checked="false">Show photos of our work</button>
+        <button type="button" class="opt" role="radio" aria-checked="false">Take bookings or orders</button>
+        <button type="button" class="opt" role="radio" aria-checked="false">Show our hours and how to get here</button>
+      </div>
+      <p class="msg" role="alert"></p>
+    </section>
+
+    <section class="step" data-key="ready" data-pick="many">
+      <h2>What do you already have?</h2>
+      <p class="hint">Pick every one that applies. None of it is needed for the demo.</p>
+      <div class="opts" role="group" aria-label="What you already have">
+        <button type="button" class="opt" data-multi role="checkbox" aria-checked="false">A logo</button>
+        <button type="button" class="opt" data-multi role="checkbox" aria-checked="false">Photos of the business or our work</button>
+        <button type="button" class="opt" data-multi role="checkbox" aria-checked="false">A price list or menu</button>
+        <button type="button" class="opt" data-multi role="checkbox" aria-checked="false" data-none>None of these yet</button>
+      </div>
+      <p class="msg" role="alert"></p>
+    </section>
+
+    <section class="step" data-key="contact">
+      <h2>Who should the Meet invite go to?</h2>
+      <p class="hint">Our manager sends the Google Meet link to this email.</p>
+      <div class="field"><label for="q-name">Your name</label><input type="text" id="q-name" autocomplete="name" maxlength="80"><p class="err">Write your name.</p></div>
+      <div class="field"><label for="q-email">Email</label><input type="email" id="q-email" autocomplete="email" maxlength="120"><p class="err">Write an email address with an @, like name@gmail.com.</p></div>
+      <div class="opts" role="radiogroup" aria-label="Better time for the Meet" data-sub="time" style="grid-template-columns:1fr 1fr">
+        <button type="button" class="opt" role="radio" aria-checked="false">Mornings</button>
+        <button type="button" class="opt" role="radio" aria-checked="false">Afternoons</button>
+      </div>
+      <p class="msg" role="alert"></p>
+    </section>
+
+    <section class="step" data-key="done">
+      <h2 tabindex="-1" id="done-h">Your answers are saved</h2>
+      <p class="hint">They are stored on this phone or computer only. Have them open at your Meet so our manager can build from them.</p>
+      <dl class="sum" id="sum"></dl>
+      <div class="ob__ctl">
+        <button type="button" class="btn btn--go" id="copy">Copy my answers</button>
+        <button type="button" class="btn" id="print">Print my answers</button>
+      </div>
+      <p class="note" id="copied" role="status"></p>
+    </section>
+
+    <div class="ob__ctl" id="ctl">
+      <button type="button" class="btn" id="back" hidden>Back</button>
+      <button type="submit" class="btn btn--go" id="next">Next question</button>
+    </div>
+    <p class="note" id="foot-note">Nothing is sent anywhere while you answer. You can go back and change any answer.</p>
+  </form>
+</main>
+
+<script src="assets/site.js"></script>
+<script>
+/* Onboarding. Answers stay in this browser (localStorage) until Moonshot Sites sets where they should be sent:
+   put that address in ENDPOINT and the last step will post the answers there as JSON. */
+(() => {
+  const ENDPOINT = '';
+  const KEY = 'moonshot-onboarding-v1';
+  const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  const steps = $$('.step'), N = steps.length - 1;
+  const caps = [
+    ['Seven questions', 'Each answer brings a little more of your site into view.'],
+    ['Your trade', 'A barber’s page and a mechanic’s page should not look alike.'],
+    ['Your town', 'People search for what you do and where you are.'],
+    ['Your pages', 'Anything you already use, the site links to.'],
+    ['The top of the page', 'One job comes first. The rest sits under it.'],
+    ['Your material', 'We can start with nothing but your answers.'],
+    ['The invite', 'One email, with the Google Meet link in it.'],
+    ['Ready', 'This is what your demo starts from.']
+  ];
+  let data = {}, at = 0;
+  try { data = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) {}
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(data)); } catch (e) {} };
+
+  /* restore */
+  const fill = (id, k) => { if (data[k]) $(id).value = data[k]; };
+  fill('#q-business', 'business'); fill('#q-town', 'town'); fill('#q-name', 'name'); fill('#q-email', 'email');
+  steps.forEach(st => {
+    const k = st.dataset.key, v = data[k === 'contact' ? 'time' : k];
+    if (!v) return;
+    $$('.opt', st).forEach(o => o.setAttribute('aria-checked', [].concat(v).includes(o.textContent)));
+  });
+
+  $$('.opt').forEach(o => o.addEventListener('click', () => {
+    const g = o.parentElement;
+    if (o.hasAttribute('data-multi')) {
+      const on = o.getAttribute('aria-checked') !== 'true';
+      if (on && o.hasAttribute('data-none')) $$('.opt', g).forEach(x => x.setAttribute('aria-checked', 'false'));
+      if (on && !o.hasAttribute('data-none')) { const n = $('[data-none]', g); if (n) n.setAttribute('aria-checked', 'false'); }
+      o.setAttribute('aria-checked', on);
+    } else $$('.opt', g).forEach(x => x.setAttribute('aria-checked', x === o));
+    const m = $('.msg', o.closest('.step')); if (m) m.textContent = '';
+  }));
+
+  function check(st) {
+    const k = st.dataset.key; let ok = true, first = null;
+    const text = (id, key, test) => {
+      const el = $(id), f = el.closest('.field'), v = el.value.trim(), good = test ? test(v) : v.length > 0;
+      f.classList.toggle('bad', !good); el.setAttribute('aria-invalid', !good);
+      if (good) data[key] = v; else { ok = false; first = first || el; }
+    };
+    const picked = g => $$('.opt[aria-checked=true]', g).map(o => o.textContent);
+    if (k === 'business') text('#q-business', 'business');
+    else if (k === 'town') text('#q-town', 'town');
+    else if (k === 'contact') {
+      text('#q-name', 'name'); text('#q-email', 'email', v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v));
+      const t = picked(st)[0]; if (t) data.time = t; else { ok = false; $('.msg', st).textContent = 'Pick mornings or afternoons for the Meet.'; first = first || $('.opt', st); }
+    } else {
+      const v = picked(st);
+      if (!v.length) { ok = false; $('.msg', st).textContent = st.dataset.pick === 'many' ? 'Pick at least one to keep going.' : 'Pick one to keep going.'; first = $('.opt', st); }
+      else data[k] = st.dataset.pick === 'many' ? v : v[0];
+    }
+    if (first) first.focus();
+    return ok;
+  }
+
+  function show(i, focus) {
+    at = i; steps.forEach((s, n) => s.classList.toggle('is-on', n === i));
+    const done = i === N;
+    $('#count').textContent = done ? 'All seven answered' : `Question ${i + 1} of ${N}`;
+    $('.ob__bar b').style.setProperty('--p', i / N);
+    $('.ob__moon').style.setProperty('--lit', (i + 1) / (N + 1));
+    $('#cap-h').textContent = caps[i][0]; $('#cap-p').textContent = caps[i][1];
+    $('#back').hidden = i === 0 || done; $('#ctl').hidden = done; $('#foot-note').hidden = done;
+    $('#next').textContent = i === N - 1 ? 'Save my answers' : 'Next question';
+    if (done) summary();
+    if (focus) { const t = done ? $('#done-h') : $('input, .opt', steps[i]); if (t) t.focus({ preventScroll: true }); scrollTo(0, 0); }
+  }
+
+  const rows = () => [['Business', data.business], ['Kind of business', data.trade], ['Town', data.town], ['Customers find you through', [].concat(data.found || []).join(', ')], ['The site should first', data.job], ['You already have', [].concat(data.ready || []).join(', ')], ['Your name', data.name], ['Email for the invite', data.email], ['Better time for the Meet', data.time]];
+  function summary() {
+    const dl = $('#sum'); dl.textContent = '';
+    rows().forEach(([a, b]) => { const d = document.createElement('div'), dt = document.createElement('dt'), dd = document.createElement('dd'); dt.textContent = a; dd.textContent = b || ''; d.append(dt, dd); dl.append(d); });
+  }
+
+  $('#form').addEventListener('submit', e => {
+    e.preventDefault();
+    if (!check(steps[at])) return;
+    save();
+    if (at === N - 1 && ENDPOINT) fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) }).catch(() => {});
+    show(at + 1, true);
+  });
+  $('#back').addEventListener('click', () => show(at - 1, true));
+  $('#print').addEventListener('click', () => print());
+  $('#copy').addEventListener('click', async () => {
+    const txt = 'Moonshot Sites onboarding answers\n' + rows().map(r => `${r[0]}: ${r[1] || ''}`).join('\n');
+    try { await navigator.clipboard.writeText(txt); $('#copied').textContent = 'Copied.'; }
+    catch (e) { $('#copied').textContent = 'Copying is blocked in this browser. Use Print my answers.'; }
+  });
+  show(0, false);
+})();
+</script>
+</body>
+</html>
